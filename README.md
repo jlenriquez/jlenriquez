@@ -37,6 +37,6 @@ Specializing in **Enterprise Low-Code Systems**, **Agentic AI Patterns**, and **
 ---
 
 ### 📬 Connect With Me
-- 🌐 [developerofstuff.com](https://www.developerofstuff.com)
+- 🌐 [developerofstuff.com](https://developerofstuff.com)
 - 💼 [LinkedIn](https://linkedin.com/in/joelenriquez)
 - 🐦 [X / Twitter](https://x.com/enriquezjl)
